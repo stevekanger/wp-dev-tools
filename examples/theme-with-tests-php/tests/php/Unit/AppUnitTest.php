@@ -127,7 +127,7 @@ final class AppUnitTest extends AbstractUnitTest {
      */
     public function test_app_version(): void {
         $app = App::instance();
-        $this->assertSame(get_file_data(APP_ROOT_FILE, ['Version' => 'Version'])['Version'], $app->version());
+        $this->assertSame(get_file_data(APP_ROOT_DIR . '/style.css', ['Version' => 'Version'])['Version'], $app->version());
 
         $app = UnitTestUtils::make_app(
             version: '1.2.3'

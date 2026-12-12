@@ -59,8 +59,8 @@ final class RestController extends AbstractController {
         register_rest_route($this->rest_namespace, self::ROUTE_EXAMPLE, [
             'methods' => 'GET',
             'callback' => [$this, 'example_route_get'],
-            'permissions_callback' => function() {
-                return current_user_can('edit_posts');
+            'permission_callback' => function() {
+                return true;
             },
         ]);
     }

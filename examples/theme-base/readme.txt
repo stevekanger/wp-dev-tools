@@ -1,7 +1,7 @@
 == Theme Base ==
 Contributors: johndoe
-Requires at least: 7.1.4
-Tested up to: 7.1.4
+Requires at least: 7.2
+Tested up to: 7.2
 Requires PHP: 8.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
